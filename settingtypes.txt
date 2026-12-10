@@ -1,0 +1,19 @@
+xd_economy.autosave_interval_hours (Autosave Interval Hours) float 0.5 0.05 24.0
+xd_economy.market_tax_rate (Market Tax Rate) float 0.015 0.0 0.5
+xd_economy.listing_fee_rate (Auction Listing Fee Rate) float 0.01 0.0 0.25
+xd_economy.auction_base_tax_rate (Auction Base Tax Rate) float 0.01 0.0 0.5
+xd_economy.auction_luxury_tax_rate (Auction Luxury Tax Rate) float 0.025 0.0 0.5
+xd_economy.max_orders_per_player (Max Active Orders Per Player) int 14 1 100
+xd_economy.max_auctions_per_player (Max Active Auctions Per Player) int 10 1 100
+xd_economy.daily_volume_cap (Daily Volume Cap) int 500000 0 1000000000
+xd_economy.price_band_percent (Allowed Price Band Around Average) float 0.25 0.05 2.0
+xd_economy.price_inertia_volume (Price Moving Average Inertia Volume) int 1500 50 1000000
+xd_economy.max_price_shift_per_trade (Max Average Shift Per Trade) float 0.04 0.005 0.25
+xd_economy.stacked_pressure_threshold (Stacked Order Volume Needed To Drift Average) int 250 32 100000
+xd_economy.price_band_multiplier (VWAP Price Band Multiplier) float 2.0 1.05 100.0
+xd_economy.vwap_min_trades (VWAP Minimum Completed Trades) int 50 1 100000
+xd_economy.orderbook_spread_multiplier (Order-Book Spread Multiplier) float 1.25 1.05 100.0
+xd_economy.patch_override_multiplier (Patch Override VWAP Multiplier) float 15.0 1.1 1000.0
+xd_economy.patch_override_active (Enable Patch Override Mode) bool false
+xd_economy.min_playtime_seconds (Minimum Playtime Seconds) int 0 0 604800
+xd_economy.allow_remote_command (Allow Remote /market and /auction Commands) bool true
